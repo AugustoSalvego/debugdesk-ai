@@ -1,4 +1,5 @@
 from sqlalchemy import Column, DateTime, Integer, String, Text
+from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
 
 from app.core.database import Base
@@ -22,3 +23,5 @@ class Ticket(Base):
         server_default=func.now(),
         onupdate=func.now(),
     )
+
+    comments = relationship("Comment", back_populates="ticket")

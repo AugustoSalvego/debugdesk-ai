@@ -3,17 +3,30 @@ __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
+*.so
 
-# Virtual environments
+# Virtual Environments
 .venv/
 venv/
 env/
 
-# Environment variables
+# Environment Variables
 .env
+.env.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type Checkers / Linters
+.mypy_cache/
+.ruff_cache/
 
 # IDE
 .vscode/
@@ -25,3 +38,15 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Docker
+docker-data/
+
+# Temporary Files
+*.tmp
+*.bak

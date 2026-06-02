@@ -1,45 +1,123 @@
 # DebugDesk AI
 
-DebugDesk AI is a technical support and debugging platform designed to help analyze tickets, logs, JavaScript errors, SQL issues, and API problems.
+DebugDesk AI is a technical support and troubleshooting platform designed to simulate real-world support workflows.
 
-The project combines backend development, REST APIs, database modeling, troubleshooting workflows, and AI-assisted support features.
+The project focuses on backend engineering, ticket management, debugging practices, database modeling and future AI-assisted support features.
 
-## Project Goals
+## Features
 
-- Build a technical support platform inspired by real-world debugging workflows.
-- Practice backend development with Python and FastAPI.
-- Use SQLAlchemy and PostgreSQL for data persistence.
-- Create a ticket management system for technical issues.
-- Add AI features for ticket classification and troubleshooting suggestions.
-- Build a professional portfolio project aligned with backend, support, debugging, and AI roles.
+### Ticket Management
 
-## Current Status
+* Create tickets
+* List tickets
+* Retrieve tickets by ID
+* Update tickets
+* Delete tickets
 
-- FastAPI project initialized.
-- Basic API running.
-- Health check endpoint created.
-- Automatic API documentation available through FastAPI Swagger UI.
+### Ticket Comments
+
+* Add comments to tickets
+* List comments by ticket
+* Ticket-to-comment relationship
+
+### API
+
+* REST API built with FastAPI
+* Automatic Swagger/OpenAPI documentation
 
 ## Tech Stack
 
 ### Backend
-- Python
-- FastAPI
-- SQLAlchemy
-- Pydantic
-- Uvicorn
 
-### Planned
-- PostgreSQL
-- Redis
-- Docker
-- RAG / Vector Database
-- AI ticket analysis
-- Frontend with HTML, CSS and JavaScript
+* Python
+* FastAPI
+* SQLAlchemy
+* Pydantic
+* Uvicorn
 
-## Running the Project
+### Database
 
-Enter the backend folder:
+* SQLite
+
+## Architecture
+
+The project follows a layered architecture:
+
+```text
+API
+Services
+Repositories
+Models
+Database
+```
+
+## Project Structure
+
+```text
+backend/
+├── app/
+│   ├── api/
+│   ├── core/
+│   ├── models/
+│   ├── repositories/
+│   ├── schemas/
+│   ├── services/
+│   └── main.py
+├── tests/
+└── requirements.txt
+```
+
+## Running Locally
+
+Enter the backend directory:
 
 ```bash
 cd backend
+```
+
+Activate the virtual environment:
+
+```bash
+source .venv/bin/activate
+```
+
+Run the API:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## Roadmap
+
+### Completed
+
+* FastAPI setup
+* Ticket CRUD
+* Ticket comments module
+
+### Planned
+
+* Ticket history
+* File and log uploads
+* PostgreSQL migration
+* Docker support
+* Redis integration
+* AI ticket classification
+* RAG knowledge base
+* Deployment
+
+## Goal
+
+Build a realistic support platform while learning backend development, software architecture, debugging workflows and AI integration.
+
+## Author
+
+**Danilo Augusto Salvego dos Santos**
+
+GitHub: [AugustoSalvego](https://github.com/AugustoSalvego)
